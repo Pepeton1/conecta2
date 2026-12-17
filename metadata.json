@@ -1,0 +1,6 @@
+{
+  "name": "Conectados",
+  "description": "Juego de mesa digital multijugador en tiempo real para parejas y grupos con pantalla anfitriona y controles móviles.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
